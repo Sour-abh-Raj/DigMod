@@ -53,10 +53,10 @@ The full Supplementary Information (§S1–§S8) documenting all model equations
 
 See main project at `06_outputs/manuscript/SUBMISSION_FREEZE_P1.md` for the full checklist.
 
-**Outstanding author-action items:**
-1. Create Figures 1, 2, 4, 5, 6
-2. Swap abstract to 229-word version
-3. Verify word count ≤5,000
-4. Verify $83/tCO₂ source for Bridge Theorem T4
-5. Extract GCAM Logit λ exponents
-6. Add this GitHub URL to data/code availability statements
+**Outstanding author-action items (2026-07-06 status):**
+1. ✓ Figures 1–6: ALL COMPLETE at 300 DPI PDF+PNG
+2. ✓ Abstract swapped to 229-word version
+3. ✓ Word count verified: 4,237 words (below 5,000 limit)
+4. ✓ $83/tCO₂ RESOLVED: Bridge Theorem T4 now uses DICEDigital MAC-SCC ($10.4/tCO₂); thresholds France $0.74, Germany $3.82, India $7.82; Figure 5 regenerated
+5. Extract GCAM Logit λ exponents (non-blocking — note "defaults used" acceptable)
+6. ✓ GitHub URL confirmed: https://github.com/Sour-abh-Raj/DigMod (push pending PI action)
