@@ -1,0 +1,44 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it using the metadata below."
+type: software
+title: "DigMod: Cross-IAM Framework for Representing Digitalization in Integrated Assessment Models"
+version: 0.9.0
+date-released: 2026-07-06
+license: MIT
+repository-code: "https://github.com/Sour-abh-Raj/DigMod"
+url: "https://github.com/Sour-abh-Raj/DigMod"
+abstract: >-
+  DigMod is a four-channel endogenous digitalization module extending DICE,
+  MESSAGEix, and GCAM with explicit AI and ICT dynamics. The framework
+  identifies the Jevons rebound threshold r*=0.82 above which AI efficiency
+  gains cause net emissions increases, demonstrates an SCC paradox in which
+  social costs rise even as temperatures fall, and derives a dispatch bias
+  formula linking electricity grid carbon intensity to carbon pricing
+  requirements.
+authors:
+  - family-names: "Raj"
+    given-names: "Sourabh"
+    orcid: "https://orcid.org/0009-0009-1026-5081"
+    affiliation: "Indian Institute of Management Sambalpur"
+keywords:
+  - integrated assessment models
+  - digitalization
+  - artificial intelligence
+  - Jevons paradox
+  - rebound effects
+  - social cost of carbon
+  - dispatch bias
+  - climate policy
+  - DICE
+  - MESSAGEix
+  - GCAM
+references:
+  - type: article
+    title: "Cross-IAM Framework for Representing Digitalization in Integrated Assessment Models"
+    authors:
+      - family-names: "Raj"
+        given-names: "Sourabh"
+        orcid: "https://orcid.org/0009-0009-1026-5081"
+    journal: "Environmental Research Letters"
+    year: 2026
+    notes: "Under review"

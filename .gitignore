@@ -1,0 +1,144 @@
+# === CREDENTIALS AND SECRETS — NEVER COMMIT ===
+.env
+*.env
+.env.*
+credentials.json
+secrets.json
+config_secrets.py
+*_api_key.txt
+*_key.txt
+entso_e_key.txt
+ember_key.txt
+gams_license.txt
+*.lic
+
+# === PYTHON ===
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+pip-wheel-metadata/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+.venv/
+venv/
+ENV/
+env/
+env.bak/
+venv.bak/
+
+# === JUPYTER ===
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# === GAMS ===
+225*
+*.lst
+*.lxi
+*.log
+*.gdx_lock
+# Keep .gdx if they are results; add exceptions below
+*.gdx
+!data/results/*.gdx
+
+# === GCAM ===
+*.xmldb
+*.db
+BaseX*/
+# Keep config XMLs but not outputs
+output/
+exe/
+
+# === R ===
+.Rhistory
+.RData
+.Rproj.user/
+*.Rproj
+.Rcheck/
+
+# === LARGE DATA FILES ===
+*.nc
+*.nc4
+*.h5
+*.hdf5
+*.parquet
+*.feather
+# Exclude large CSV but keep sample data
+*.csv
+!data/inputs/sample_*.csv
+!data/results/sample_*.csv
+
+# === MATLAB ===
+*.asv
+*.m~
+
+# === OPERATING SYSTEM ===
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+.Spotlight-V100
+.Trashes
+
+# Windows
+Thumbs.db
+Thumbs.db:encryptable
+ehthumbs.db
+ehthumbs_vista.db
+Desktop.ini
+$RECYCLE.BIN/
+*.cab
+*.msi
+*.msix
+*.msm
+*.msp
+*.lnk
+
+# Linux
+*~
+
+# === EDITORS ===
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+.project
+.pydevproject
+*.sublime-project
+*.sublime-workspace
+
+# === BUILD AND DISTRIBUTION ===
+*.whl
+node_modules/
+.cache/
+
+# === TEMPORARY FILES ===
+tmp/
+temp/
+scratch/
+*.tmp
+*.bak
+*.orig
+
+# === PAPER — DO NOT COMMIT UNPUBLISHED DRAFT ===
+# Uncomment when paper is accepted/published:
+# papers/paper1/*.md
+# papers/paper1/*.pdf

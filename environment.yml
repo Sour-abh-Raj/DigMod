@@ -1,0 +1,36 @@
+name: digmod
+channels:
+  - conda-forge
+  - defaults
+dependencies:
+  - python=3.10
+  - numpy=1.24
+  - scipy=1.11
+  - pandas=2.0
+  - matplotlib=3.7
+  - seaborn=0.12
+  - jupyter
+  - jupyterlab
+  - ipykernel
+  - pip
+  - pip:
+    - SALib==1.4.7
+    - ixmp==3.6.0
+    - message-ix==3.6.0
+    - message_ix_models>=2023.9.12
+    - plotly>=5.14.0
+    - kaleido>=0.2.1
+    - openpyxl>=3.1.0
+    - xlrd>=2.0.0
+    - pyyaml>=6.0
+    - tqdm>=4.65.0
+    - click>=8.1.0
+    - pytest>=7.4.0
+    - pytest-cov>=4.1.0
+    - black>=23.0.0
+    - isort>=5.12.0
+    - flake8>=6.0.0
+
+# MESSAGEix requires Java 11 and ixmp (above)
+# GAMS 54.1.0 + CPLEX 22.1 must be installed separately (proprietary)
+# GCAM 9.1 must be built from source (see docs/REPRODUCIBILITY.md)
